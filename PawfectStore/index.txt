@@ -1,0 +1,218 @@
+Pawfect Store - Premium Pet Essentials
+This is a modern eCommerce HTML template made by Pawfect Studio.
+
+#---------- HEADER ----------#
+
+aria-label = toggle menu
+
+<ion-icon name="menu-outline" aria-hidden="true" class="menu-icon"></ion-icon>
+<ion-icon name="close-outline" aria-label="true" class="close-icon"></ion-icon>
+
+Pawfect Store
+
+Home
+Shop
+Collections
+Blog
+Contact
+
+Log In
+
+aria-label = Search
+<ion-icon name="search-outline" aria-hidden="true"></ion-icon>
+
+aria-label = User
+<ion-icon name="person-outline" aria-hidden="true"></ion-icon>
+
+aria-label = Cart
+<ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+0
+
+
+
+#---------- HERO ----------#
+
+Healthy Choices
+For Happy Pets
+
+Get up to 50% Off on Your First Order
+
+Shop Now
+
+
+
+#---------- CATEGORY ----------#
+
+Top
+Categories
+
+alt = Dog Food
+Dog Food
+
+alt = Cat Treats
+Cat Treats
+
+alt = Pet Toys
+Pet Toys
+
+alt = Grooming Kits
+Grooming Kits
+
+alt = Health & Supplements
+Health & Supplements
+
+
+
+#---------- OFFERS ----------#
+
+Exclusive Online Offers
+Big Seasonal
+Deals
+Read More
+
+Care & Comfort
+Give your pets the love they deserve.
+
+Brands You’ll Adore
+New Arrivals
+2025 Collection
+
+
+
+#---------- PRODUCT ----------#
+
+Best
+Sellers
+
+alt = NutriBite Dog Biscuits
+
+aria-label = add to cart
+
+<ion-icon name="bag-add-outline" aria-hidden="true"></ion-icon>
+
+<ion-icon name="star" aria-hidden="true"></ion-icon>
+(5)
+NutriBite Dog Biscuits
+$19.00
+
+alt = WhiskerLick Tuna Treats
+(3)
+WhiskerLick Tuna Treats
+$29.00
+
+alt = FurryFresh Shampoo
+(4)
+FurryFresh Shampoo
+$35.00
+
+alt = PawJoy Chew Bone
+(2)
+PawJoy Chew Bone
+$15.00
+
+alt = GlowBall Pet Toy
+(1)
+GlowBall Pet Toy
+$25.00
+
+
+
+#---------- SERVICE ----------#
+
+Everything your pet needs,
+when they need it.
+
+alt = service icon
+
+Free Same-Day Delivery
+Order before 2pm for free doorstep delivery.
+
+30-Day Easy Returns
+Not satisfied? Return within 30 days hassle-free.
+
+Secure Payment
+Your transactions are safe and encrypted.
+
+24/7 Support
+We’re here whenever you and your pet need us.
+
+
+
+#---------- CTA ----------#
+
+alt = cat
+
+alt = satisfaction guarantee
+
+Love it or Replace it — 100% Satisfaction Guarantee
+
+At Pawfect Store, we promise your pets will love our products.
+If not, we’ll replace or refund with no questions asked.
+
+Learn More
+
+
+
+#---------- BRAND ----------#
+
+Trusted
+Pet Brands
+
+alt = brand logo
+
+
+
+#---------- FOOTER ----------#
+
+Pawfect Store
+
+For any inquiries, reach us at hello@pawfectstore.com
+
+<ion-icon name="location-outline" aria-hidden="true"></ion-icon>
+221 Greenway Rd, Springfield, IL 62701
+
+<ion-icon name="call-outline" aria-hidden="true"></ion-icon>
+(+1)-9876-54-3210
+
+<ion-icon name="logo-facebook"></ion-icon>
+<ion-icon name="logo-twitter"></ion-icon>
+<ion-icon name="logo-pinterest"></ion-icon>
+<ion-icon name="logo-instagram"></ion-icon>
+
+Company
+
+About Us
+Contact Us
+Careers
+FAQs
+Affiliate Program
+
+Information
+
+Online Store
+Privacy Policy
+Refund Policy
+Shipping Policy
+Terms of Service
+Track Order
+
+Services
+
+Pet Grooming
+Training & Care
+Veterinary Support
+Pet Insurance
+Adoption Help
+Resource Hub
+
+© 2025 Made with ♥ by Pawfect Studio.
+
+alt = payment method
+
+
+
+#---------- BACK TO TOP ----------#
+
+aria-label = back to top
+
+<ion-icon name="chevron-up" aria-hidden="true"></ion-icon>
